@@ -1,0 +1,16 @@
+D:\дз c#\task1\task1\bin\Debug\task1.exe.config
+D:\дз c#\task1\task1\bin\Debug\task1.exe
+D:\дз c#\task1\task1\bin\Debug\task1.pdb
+D:\дз c#\task1\task1\obj\Debug\DictionaryApp.csproj.AssemblyReference.cache
+D:\дз c#\task1\task1\obj\Debug\MainWindow.g.cs
+D:\дз c#\task1\task1\obj\Debug\App.g.cs
+D:\дз c#\task1\task1\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз c#\task1\task1\obj\Debug\task1_MarkupCompile.cache
+D:\дз c#\task1\task1\obj\Debug\task1_MarkupCompile.lref
+D:\дз c#\task1\task1\obj\Debug\MainWindow.baml
+D:\дз c#\task1\task1\obj\Debug\task1.g.resources
+D:\дз c#\task1\task1\obj\Debug\task1.Properties.Resources.resources
+D:\дз c#\task1\task1\obj\Debug\DictionaryApp.csproj.GenerateResource.cache
+D:\дз c#\task1\task1\obj\Debug\DictionaryApp.csproj.CoreCompileInputs.cache
+D:\дз c#\task1\task1\obj\Debug\task1.exe
+D:\дз c#\task1\task1\obj\Debug\task1.pdb
